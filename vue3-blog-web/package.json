@@ -1,0 +1,33 @@
+{
+  "name": "vue3-blog-web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --fix --ignore-path .gitignore"
+  },
+  "dependencies": {
+    "@kangc/v-md-editor": "^2.3.18",
+    "axios": "^1.7.2",
+    "danmaku-vue": "^1.0.2",
+    "dotenv": "^16.4.5",
+    "echarts": "^5.5.0",
+    "element-plus": "^2.7.3",
+    "md-editor-v3": "^4.17.0",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.2",
+    "vue3-video-play": "^1.3.2",
+    "vue3typed": "^0.1.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^9.23.0",
+    "sass": "^1.77.2",
+    "sass-loader": "^14.2.1",
+    "vite": "^5.2.8"
+  }
+}

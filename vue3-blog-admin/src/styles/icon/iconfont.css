@@ -1,0 +1,143 @@
+@font-face {
+  font-family: "iconfont";
+  /* Project id 4579720 */
+  src: url('//at.alicdn.com/t/c/font_4579720_6byv27o4267.woff2?t=1720001676604') format('woff2'),
+    url('//at.alicdn.com/t/c/font_4579720_6byv27o4267.woff?t=1720001676604') format('woff'),
+    url('//at.alicdn.com/t/c/font_4579720_6byv27o4267.ttf?t=1720001676604') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-Vue:before {
+  content: "\e799";
+}
+
+.icon-SPRINGBOOT:before {
+  content: "\e770";
+}
+
+.icon-icon_es:before {
+  content: "\e601";
+}
+
+.icon-MinIO:before {
+  content: "\e7cd";
+}
+
+.icon-Redis:before {
+  content: "\e788";
+}
+
+.icon-a:before {
+  content: "\e773";
+}
+
+.icon-biaoqian:before {
+  content: "\e637";
+}
+
+.icon-fenlei:before {
+  content: "\e62f";
+}
+
+.icon-daochu:before {
+  content: "\e673";
+}
+
+.icon-daoru:before {
+  content: "\e616";
+}
+
+.icon-kejian:before {
+  content: "\e689";
+}
+
+.icon-bukejian:before {
+  content: "\e61d";
+}
+
+.icon-caogao:before {
+  content: "\e600";
+}
+
+.icon-pinglun:before {
+  content: "\e607";
+}
+
+.icon-xihuan:before {
+  content: "\e86f";
+}
+
+.icon-shanchu:before {
+  content: "\e8b6";
+}
+
+.icon-xiugai:before {
+  content: "\e60e";
+}
+
+.icon-xinzeng:before {
+  content: "\e7e4";
+}
+
+.icon-shanchupiliangshanchu:before {
+  content: "\e60d";
+}
+
+.icon-zhongzhi:before {
+  content: "\e652";
+}
+
+.icon-sousuo1:before {
+  content: "\e78f";
+}
+
+.icon-jia:before {
+  content: "\e695";
+}
+
+.icon-tongzhi:before {
+  content: "\e629";
+}
+
+.icon-youqinglianjie:before {
+  content: "\e636";
+}
+
+.icon-xinxi:before {
+  content: "\e628";
+}
+
+.icon-shuoshuo:before {
+  content: "\e613";
+}
+
+.icon-liuyan:before {
+  content: "\e614";
+}
+
+.icon-xiangce:before {
+  content: "\e6ab";
+}
+
+.icon-geren1:before {
+  content: "\e611";
+}
+
+.icon-shouye:before {
+  content: "\e633";
+}
+
+.icon-16:before {
+  content: "\e61e";
+}
+
+.icon-xiangmu:before {
+  content: "\e615";
+}

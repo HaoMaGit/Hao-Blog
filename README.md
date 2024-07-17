@@ -119,7 +119,7 @@ npm run dev
 
 **java-blog-system**文件夹
 
-- 后端分为两个服务一个对应web端一个admin段
+- 后端分为两个服务一个对应web端一个admind端
 - 打开项目 配置jdk 加载maven依赖
 - 安装mysql redis mq es mongoDb minio 
 - 将sql文件夹中的sql放入到你的数据库中

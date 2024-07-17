@@ -128,7 +128,54 @@ npm run dev
 - 配置完分词器需要创建索引结构
 
 ```
-
+curl -X PUT "http://localhost:9200/article" -H 'Content-Type: application/json' -d'  
+{  
+  "settings": {},  
+  "mappings": {  
+    "properties": {  
+      "id": {  
+        "type": "long"  
+      },  
+      "title": {  
+        "type": "text",  
+        "analyzer": "standard"  
+      },  
+      "describe": {  
+        "type": "text",  
+        "index": false  
+      },  
+      "categoryName": {  
+        "type": "keyword"  
+      },  
+      "labelName": {  
+        "type": "keyword"  
+      },  
+      "cover": {  
+        "type": "keyword",  
+        "index": false  
+      },  
+      "status": {  
+        "type": "integer"  
+      },  
+      "sort": {  
+        "type": "integer"  
+      },  
+      "hot": {  
+        "type": "integer"  
+      },  
+      "content": {  
+        "type": "text",  
+        "analyzer": "standard"  
+      },  
+      "createTime": {  
+        "type": "date"  
+      },  
+      "updateTime": {  
+        "type": "date"  
+      }  
+    }  
+  }  
+}'
 ```
 
 - 安装mongoDb完成后打开可视化界面需要先使用

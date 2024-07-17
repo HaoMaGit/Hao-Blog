@@ -1,0 +1,57 @@
+server:
+  servlet:
+    context-path: /api
+  port: 9779
+spring:
+  datasource:
+    driver-class-name:
+    url: jdbc:mysql://127.0.0.1:3306/blog-admin?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+  redis:
+    host: 127.0.0.1
+    port: 6379
+    password: 123456
+  elasticsearch:
+    uris: 127.0.0.1:9200
+  data:
+    mongodb:
+      field-naming-strategy: org.springframework.data.mapping.model.SnakeCaseFieldNamingStrategy # 自动转驼峰
+      host: 127.0.0.1
+      port: 27017
+      database: blog
+  #      password:
+  #      username:
+  rabbitmq:
+    port: 5672
+    host: 127.0.0.1
+    #    username:
+    #    password:
+    publisher-confirm-type: CORRELATED # 消息确认模式
+    publisher-returns: true # 消息无法路由回调
+    listener:
+      simple:
+        prefetch: 1
+        concurrency: 3
+        acknowledge-mode: manual # 手动确认
+mybatis-plus:
+  configuration:
+    # 在映射实体或者属性时，将数据库中表名和字段名中的下划线去掉，按照驼峰命名法映射
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl # 日志
+  global-config:
+    db-config:
+      id-type: ASSIGN_ID # 使用手动指定ID的方式。也就是说，当你插入数据时，需要手动为实体类中的ID属性设置值。
+
+minio:
+  # MinIO服务器地址
+  endpoint: http://127.0.0.1:9000
+  # MinIO服务器访问凭据
+  accessKey: minioadmin
+  secretKey: minioadmin
+  # MinIO桶名称
+  bucket: blog
+  # MinIO读取路径前缀
+  readPath: http://127.0.0.1:9000
+
+

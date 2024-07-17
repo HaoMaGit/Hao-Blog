@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.haoma.mapper.TalkAdminMapper">
+    <select id="getTalkList" resultType="com.haoma.vo.TalkVo">
+        select t.id
+             , t.content
+             , t.create_time  as tCreateTime
+             , t.like_count
+             , t.comment_count
+             , ti.url
+             , tc.content     as comment
+             , tc.create_time as tcCreateTime
+             , tc.id as commentId
+             , tc.is_deleted
+             , tu.name
+             , tu.user_url
+        from talk t
+                 left join talk_comment_relation tcr on t.id = tcr.talk_id
+                 left join talk_comment tc on tcr.comment_id = tc.id
+                 left join talk_url_relation tur on tur.talk_id = t.id
+                 left join talk_image ti on ti.id = tur.url_id
+                 left join user_comment_relation ucr on ucr.comment_id = tc.id
+                 left join talk_user tu on tu.id = ucr.user_id
+        where status = #{status} and t.is_deleted = 0
+        order by t.create_time desc ,tc.create_time;
+    </select>
+</mapper>

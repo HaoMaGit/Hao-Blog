@@ -241,8 +241,8 @@ minio:
   # MinIO服务器地址
   endpoint: http://127.0.0.1:9000
   # MinIO服务器访问凭据
-  accessKey: minioadmin
-  secretKey: minioadmin
+  accessKey: 
+  secretKey: 
   # MinIO桶名称
   bucket: blog
   # MinIO读取路径前缀
